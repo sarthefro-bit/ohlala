@@ -1,0 +1,6 @@
+{
+  "name": "Oh La La Français",
+  "description": "A premium Persian-language French learning web application featuring personalized dashboards, course management, quizzes, flashcards, and an AI-powered conversational tutor.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

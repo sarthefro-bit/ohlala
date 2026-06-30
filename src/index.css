@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Peyda", "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Peyda", "Space Grotesk", "Vazirmatn", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-vazir: "Vazirmatn", sans-serif;
+
+  /* Premium Baby Pink Theme Overrides */
+  --color-rose-50: #fff0f3;
+  --color-rose-100: #ffd6e0;
+  --color-rose-200: #fbcfe8;
+  --color-rose-300: #f9a8d4;
+  --color-rose-400: #f472b6;
+  --color-rose-500: #ec4899; /* vibrant baby pink */
+  --color-rose-600: #d02c77;
+  --color-rose-700: #be185d;
+
+  /* Universal Style Guide Color Tokens */
+  --color-pink-primary: #FF91CD;
+  --color-pink-deep: #F06FA7;
+  --color-pink-stripe: #FFD6EB;
+  --color-cream-card: #FFFCF6;
+  --color-text-heading: #1A1A1A;
+  --color-text-body: #222222;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FFFCF6; /* warm cream/off-white */
+  color: var(--color-text-body);
+  direction: rtl; /* Persian is RTL by default */
+}
+
+/* Vertical stripe pattern for page background */
+.bg-striped-pink {
+  background-color: #ffffff;
+  background-image: repeating-linear-gradient(90deg, rgba(255, 214, 235, 0.22) 0px, rgba(255, 214, 235, 0.22) 3px, transparent 3px, transparent 45px);
+}
+
+/* Custom scrollbars for nice UX */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f5f5f4;
+}
+::-webkit-scrollbar-thumb {
+  background: #e7e5e4;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d6d3d1;
+}
+
+/* Elegant animations helper */
+.french-text {
+  font-family: var(--font-display);
+  direction: ltr;
+  display: inline-block;
+}
